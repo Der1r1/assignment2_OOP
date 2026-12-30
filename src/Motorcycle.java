@@ -1,6 +1,6 @@
 public class Motorcycle extends Vehicle
 {
-    public boolean hasSidecar;
+    private final boolean hasSidecar;
 
     Motorcycle(String brand, int year, boolean hasSidecar)
     {

@@ -33,11 +33,6 @@ public abstract class Vehicle
 
     }
 
-    protected String getBrand()
-    {
-        return brand;
-    }
-
     void assignDriver(Driver driver)
     {
         this.driver=driver;
